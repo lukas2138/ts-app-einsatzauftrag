@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anleitung – Einsatzauftrag – Taktstruktur</title>
+  <meta name="theme-color" content="#13233f">
+  <script>try{var t=localStorage.getItem('ts-thema');if(t==='hell'||t==='dunkel')document.documentElement.dataset.thema=t}catch(e){}</script>
+  <link rel="icon" href="/icons/icon.svg" type="image/svg+xml">
+  <script type="module" src="/src/seite.ts"></script>
+</head>
+<body class="anleitung-druck">
+  <!--
+    PFLEGEHINWEIS: Diese Anleitung beschreibt den aktuellen Stand der App.
+    Bei JEDER Änderung an Funktionen, Bedienung, Knöpfen, Texten, PDF-Ausgabe oder Weitergabe
+    ist diese Datei im selben Commit mit anzupassen (siehe CLAUDE.md).
+  -->
+  <header class="kopf">
+    <a class="knopf-start" href="./">←&nbsp;Zur App</a>
+    <a class="knopf-start nur-breit" href="https://taktstruktur.de/">Alle Apps</a>
+    <a class="kopf-logo" href="https://taktstruktur.de/" aria-label="Taktstruktur, zur Startseite">
+      <svg class="kopf-marke" viewBox="359 308 306 245" aria-hidden="true"><path fill="#fff" d="M359 308H665L645 347H531V426H493V347H379Z"/><path fill="#0265ff" d="M479 365A56.5 56.5 0 0 0 479 478H545A18.5 18.5 0 0 1 545 515H443L423 553H545A56.5 56.5 0 0 0 545 440H479A18.5 18.5 0 0 1 479 403Z"/></svg>
+      <svg class="kopf-schriftzug" viewBox="17 15 1868 171" aria-hidden="true"><path fill="#fff" fill-rule="evenodd" d="M16.9 19.1 L149.2 19.1 L149.2 52.5 L100.4 52.5 L100.4 181.8 L64.8 181.8 L64.8 52.5 L16.9 52.5Z M210.1 18.5 L242.6 18.5 L311.2 181.9 L273.7 181.9 L259.2 145.7 L192.2 145.7 L178.2 181.9 L141.4 181.9Z M226.0 62.7 L205.7 114.9 L246.6 114.9Z M334.4 19.3 L370.0 19.3 L370.0 89.8 L433.7 19.3 L477.1 19.3 L411.8 89.8 L479.8 181.9 L436.6 181.9 L388.0 114.0 L370.0 132.7 L370.0 181.9 L334.4 181.9Z M486.6 19.1 L618.9 19.1 L618.9 52.5 L570.1 52.5 L570.1 181.8 L534.6 181.8 L534.6 52.5 L486.6 52.5Z M735.2 65.1 C720.3 55.0 707.5 49.0 694.5 49.0 C679.7 49.0 672.7 55.3 672.7 63.6 C673.3 74.6 680.0 77.0 704.2 84.0 C739.8 92.0 758.0 105.0 758.0 133.6 C757.4 165.9 734.6 184.1 700.5 184.1 C674.3 185.0 647.9 174.8 630.8 158.0 L651.8 133.2 C668.0 145.0 681.4 153.2 699.9 152.3 C714.9 153.2 723.5 145.7 722.6 137.6 C722.6 126.4 713.5 122.0 688.9 116.0 C659.0 109.2 636.2 97.4 637.4 65.4 C638.9 36.6 661.0 17.5 693.7 16.6 C716.7 17.2 735.2 23.0 753.3 38.6Z M773.4 19.1 L905.6 19.1 L905.6 52.5 L856.9 52.5 L856.9 181.8 L821.4 181.8 L821.4 52.5 L773.4 52.5Z M931.3 19.1 L1002.4 19.1 C1041.1 19.1 1064.3 40.9 1064.3 74.4 C1064.3 98.2 1050.7 116.2 1028.8 123.9 L1068.9 181.7 L1028.8 181.7 L992.8 129.6 L966.8 129.6 L966.8 181.7 L931.3 181.7Z M966.8 52.0 L966.8 98.2 L999.6 98.2 C1018.5 98.2 1028.8 88.8 1028.8 74.4 C1028.8 60.6 1018.5 52.0 1002.4 52.0Z M1092.3 19.2 L1128.2 19.2 L1128.2 111.6 C1128.2 138.2 1140.7 151.2 1162.6 151.2 C1184.5 151.2 1196.0 138.2 1196.0 111.6 L1196.0 19.2 L1231.5 19.2 L1231.5 111.6 C1231.5 160.3 1203.0 185.0 1160.4 185.0 C1118.7 185.0 1092.3 160.3 1092.3 111.6Z M1266.1 19.3 L1301.8 19.3 L1301.8 89.8 L1365.5 19.3 L1408.8 19.3 L1343.5 89.8 L1411.5 181.9 L1368.3 181.9 L1319.8 114.0 L1301.8 132.7 L1301.8 181.9 L1266.1 181.9Z M1417.8 19.1 L1550.2 19.1 L1550.2 52.5 L1501.4 52.5 L1501.4 181.8 L1465.8 181.8 L1465.8 52.5 L1417.8 52.5Z M1573.0 19.2 L1609.0 19.2 L1609.0 111.6 C1609.0 138.2 1621.5 151.2 1643.3 151.2 C1665.2 151.2 1676.8 138.2 1676.8 111.6 L1676.8 19.2 L1712.2 19.2 L1712.2 111.6 C1712.2 160.3 1683.8 185.0 1641.2 185.0 C1599.5 185.0 1573.0 160.3 1573.0 111.6Z M1747.0 19.1 L1818.2 19.1 C1856.8 19.1 1880.0 40.9 1880.0 74.4 C1880.0 98.2 1866.5 116.2 1844.5 123.9 L1884.7 181.7 L1844.5 181.7 L1808.6 129.6 L1782.5 129.6 L1782.5 181.7 L1747.0 181.7Z M1782.5 52.0 L1782.5 98.2 L1815.3 98.2 C1834.2 98.2 1844.5 88.8 1844.5 74.4 C1844.5 60.6 1834.2 52.0 1818.2 52.0Z"/></svg>
+    </a>
+    <h1>Anleitung</h1>
+    <span style="margin-left:auto"></span>
+    <button class="knopf-start" id="btn-thema" type="button"><span class="thema-symbol" data-thema-symbol></span><span class="nur-breit">&nbsp;Darstellung: <span data-thema-text>Automatisch</span></span></button>
+    <button class="knopf-start" onclick="window.print()">⎙<span class="nur-breit">&nbsp;Drucken</span></button>
+  </header>
+
+  <main class="textseite anleitung">
+    <section class="karte">
+      <h2>Inhalt</h2>
+      <ol class="inhalt">
+        <li><a href="#ueberblick">Überblick</a></li>
+        <li><a href="#ausfuellen">Einsatzauftrag ausfüllen</a></li>
+        <li><a href="#folge">Nächster Auftrag und Auftrag kopieren</a></li>
+        <li><a href="#pdf">PDF, Drucken und als Datei weiterschicken</a></li>
+        <li><a href="#weitergabe">Link und QR-Code</a></li>
+        <li><a href="#tabelle">Viele Aufträge aus Excel oder CSV</a></li>
+        <li><a href="#kopf">Kopf und Schrift</a></li>
+        <li><a href="#liste">Liste, Sicherung, Löschen</a></li>
+        <li><a href="#darstellung">Darstellung hell/dunkel</a></li>
+        <li><a href="#wichtig">Wichtig zu wissen</a></li>
+      </ol>
+    </section>
+
+    <section class="karte" id="ueberblick">
+      <h2>1. Überblick</h2>
+      <p>Mit der App wird der <strong>Einsatzauftrag</strong> als Vordruck ausgefüllt und als PDF ausgegeben –
+        möglichst auf einer A4-Seite. Der Aufbau: Absender, Einsatz, lfd. Nr. und Empfänger, dann
+        <em>1. Lage</em>, <em>2. Auftrag</em>, <em>3. Durchführung</em>, <em>4. Logistik</em>, <em>5. Führung und Verbindung</em>,
+        zuletzt Unterschrift und Absendung.</p>
+      <ul>
+        <li>Alle Daten bleiben <strong>lokal auf dem Gerät</strong> im Browser – kein Login, kein Server.</li>
+        <li>Die App funktioniert nach dem ersten Aufruf auch <strong>ohne Internet</strong> und lässt sich über das Browser-Menü
+          („Zum Startbildschirm hinzufügen“ bzw. „App installieren“) wie eine App installieren. Nur die Excel-Funktionen müssen
+          einmal mit Internet benutzt worden sein.</li>
+        <li>Ein Einsatzauftrag bleibt <strong>jederzeit änderbar</strong>. Er wird nicht festgeschrieben.</li>
+      </ul>
+    </section>
+
+    <section class="karte" id="ausfuellen">
+      <h2>2. Einsatzauftrag ausfüllen</h2>
+      <ol>
+        <li>Oben rechts <strong>„+ Neuer Einsatzauftrag“</strong> tippen (beim ersten Start ist schon ein leerer offen).</li>
+        <li>Felder ausfüllen. Alle sind freiwillig; was leer bleibt, bleibt auch im Vordruck leer. Gespeichert wird beim Tippen.</li>
+        <li>Die <strong>Vorschau</strong> zeigt den Vordruck so, wie er in der PDF steht (auf schmalen Bildschirmen unter dem Formular).</li>
+      </ol>
+      <table class="vergleich">
+        <thead><tr><th>Feld</th><th>Inhalt</th></tr></thead>
+        <tbody>
+          <tr><td>Absender, Empfänger</td><td>wer den Auftrag erteilt und wer ihn erhält</td></tr>
+          <tr><td>Für den Einsatz, Lfd. Nr.</td><td>Bezeichnung des Einsatzes und laufende Nummer des Auftrags</td></tr>
+          <tr><td>1. Lage</td><td>1a Gefahren- / Schadenlage, 1b eigene Lage, 1c Unterstellung und Abgabe von Kräften</td></tr>
+          <tr><td>2. Auftrag</td><td>der erhaltene Auftrag</td></tr>
+          <tr><td>3. Durchführung</td><td>3a Schwerpunkt, eigene Absicht, 3b Einzelaufträge, 3c Zusammenarbeit mit anderen Kräften und
+            Koordinierung, Zeitangaben, Schutzmaßnahmen</td></tr>
+          <tr><td>4. Logistik</td><td>4a Verpflegung, 4b Verbrauchsgüter, 4c Betriebsstoff, 4d Instandsetzung, 4e Medizinische Versorgung,
+            4f Unterbringung, 4g Haushalt, Handkasse, Abrechnung</td></tr>
+          <tr><td>5. Führung und Verbindung</td><td>je Feld eine Zeile im Vordruck; mit <strong>„+ Weitere Zeile“</strong> kommen weitere dazu</td></tr>
+          <tr><td>Ort, Datum</td><td><strong>„Heute“</strong> setzt das Datum im Format <code>TTMMMJJ</code> (z. B. <code>15DEZ26</code>) hinter den Ort</td></tr>
+          <tr><td>Unterschrift</td><td>Name in Druckschrift, freiwillig; unterschrieben wird auf dem Ausdruck</td></tr>
+          <tr><td>Abgesandt am / um / von</td><td><strong>„Jetzt“</strong> setzt Datum (<code>TTMMMJJ</code>) und Uhrzeit (<code>hhmm</code>, z. B. <code>1534</code>) nach der Uhr des Geräts</td></tr>
+        </tbody>
+      </table>
+      <h3>Übung</h3>
+      <p>Mit dem Haken <strong>„Übung“</strong> trägt jede Seite quer das Wasserzeichen „ÜBUNG“, und auch die Fußzeile nennt es. So wird
+        ein Übungsauftrag nicht für einen echten gehalten. In der Liste steht dann „ÜB“ statt „EA“.</p>
+    </section>
+
+    <section class="karte" id="folge">
+      <h2>3. Nächster Auftrag und Auftrag kopieren</h2>
+      <p>Beide Knöpfe legen einen <strong>neuen</strong> Einsatzauftrag an; der bisherige bleibt unverändert in der Liste. Die lfd. Nr.
+        zählt auf die nächste Nummer, die in diesem Einsatz noch frei ist.</p>
+      <table class="vergleich">
+        <thead><tr><th>Knopf</th><th>wird geleert</th><th>geeignet für</th></tr></thead>
+        <tbody>
+          <tr><td><strong>„⏭ Nächster Auftrag“</strong></td><td>Empfänger, 2. Auftrag, 3. Durchführung, Abgesandt (am, um)</td><td>ein weiterer Auftrag bei gleicher Lage</td></tr>
+          <tr><td><strong>„⧉ Auftrag kopieren“</strong></td><td>Empfänger, Abgesandt (am, um)</td><td>derselbe Auftrag an einen weiteren Empfänger</td></tr>
+        </tbody>
+      </table>
+      <p class="hinweis">„Ort, Datum“ und „Abgesandt von“ werden mitgenommen – bitte prüfen. Der Haken „Übung“ bleibt gesetzt.</p>
+    </section>
+
+    <section class="karte" id="pdf">
+      <h2>4. PDF, Drucken und als Datei weiterschicken</h2>
+      <ul>
+        <li><strong>„⤓ PDF“</strong> speichert den Einsatzauftrag (DIN A4 hoch), <strong>„⎙ Drucken“</strong> öffnet dieselbe PDF zum Drucken.</li>
+        <li><strong>„↗ PDF teilen …“</strong> (auf Geräten, die das können) öffnet das Teilen-Menü – z. B. Messenger, E-Mail oder AirDrop.
+          Lehnt der Browser das ab, wird die PDF gespeichert.</li>
+        <li><strong>Eine Seite, wenn möglich:</strong> Die Schrift wird von 10 bis auf 8 pt verkleinert. Reicht das nicht, läuft der
+          Auftrag auf weiteren Seiten weiter. Dort stehen Kopf, lfd. Nr. und „Seite x von y“. Text in den Abschnitten wird nie
+          abgeschnitten; nur lfd. Nr. und „Abgesandt“ werden bei Überlänge mit „…“ gekürzt. Oben steht, wie viele Seiten es sind.</li>
+        <li><strong>Die PDF enthält die Eingaben zusätzlich als Daten.</strong> Der Empfänger kann sie in der App einlesen und
+          weiterbearbeiten. Das gilt nicht für Ausdrucke und Scans und meist auch nicht für PDFs, die in einem anderen Programm neu gespeichert wurden.</li>
+        <li>Dateiname: <code>Einsatzauftrag_Nr12_1_Gruppe_15DEZ26.pdf</code> (Nr., Empfänger, Tag des Speicherns).</li>
+      </ul>
+    </section>
+
+    <section class="karte" id="weitergabe">
+      <h2>5. Link und QR-Code</h2>
+      <table class="vergleich">
+        <thead><tr><th>Weg</th><th>geeignet für</th></tr></thead>
+        <tbody>
+          <tr><td><strong>PDF</strong><br><small>„⤓ PDF“, „↗ PDF teilen …“</small></td><td>Ausdruck und Daten in einem: Messenger, E-Mail, USB-Stick</td></tr>
+          <tr><td><strong>Link</strong><br><small>„▦ Link &amp; QR-Code“</small></td><td>schnell per Messenger oder E-Mail; sehr lange Links kürzen manche Messenger</td></tr>
+          <tr><td><strong>QR-Code</strong><br><small>„▦ Link &amp; QR-Code“</small></td><td>von Gerät zu Gerät oder ausgedruckt</td></tr>
+        </tbody>
+      </table>
+      <p class="hinweis">Alle drei Wege enthalten sämtliche Felder. Kennung, Organisation und Logo aus „Kopf und Schrift“ gehen nur als Bild der PDF mit.</p>
+      <h3>Senden</h3>
+      <ul>
+        <li>Im Dialog „Link &amp; QR-Code“: <strong>„Link kopieren“</strong>, <strong>„Link teilen …“</strong> (Teilen-Menü),
+          <strong>„QR-Code als PNG“</strong> (Bild des angezeigten Codes) und <strong>„QR-Codes als PDF“</strong> (alle Codes zum Ausdrucken).</li>
+        <li>Lange Aufträge werden auf <strong>mehrere QR-Codes</strong> verteilt („Code 1 von 3“ – mit ‹ › blättern).
+          Alle Codes nacheinander einlesen.</li>
+        <li>Link und QR-Code verweisen auf <code>https://einsatzauftrag.taktstruktur.de/</code>. Die Daten stehen hinter dem „#“ und werden
+          nicht an einen Server übertragen. <strong>Wer den Link oder Code hat, kann den Auftrag lesen.</strong></li>
+      </ul>
+      <h3>Empfangen</h3>
+      <ul>
+        <li><strong>Link:</strong> einfach öffnen – der Einsatzauftrag wird eingelesen.</li>
+        <li><strong>QR-Code:</strong> in der Liste (☰ auf dem Handy) <strong>„▦ QR-Code einlesen“</strong> →
+          <strong>„Kamera starten“</strong> oder <strong>„Foto/Bild wählen“</strong> (Foto oder Screenshot eines Codes), dann „Übernehmen“.</li>
+        <li><strong>PDF oder Sicherungsdatei:</strong> in der Liste <strong>„⤒ Auftrag einlesen (PDF/Datei)“</strong>.</li>
+      </ul>
+      <h3>Was beim erneuten Einlesen passiert</h3>
+      <ul>
+        <li>Eingelesene Aufträge kommen <strong>neu in die Liste</strong> und sind mit „Eingelesen“ gekennzeichnet.</li>
+        <li>Ist genau derselbe Auftrag schon da, wird er nur geöffnet.</li>
+        <li>Eine geänderte Fassung wird <strong>zusätzlich</strong> abgelegt. Überschrieben wird nie etwas – bei Bedarf die alte Fassung löschen.</li>
+      </ul>
+    </section>
+
+    <section class="karte" id="tabelle">
+      <h2>6. Viele Aufträge aus Excel oder CSV</h2>
+      <ol>
+        <li>In der Liste <strong>„▤ Excel-/CSV-Tabelle“</strong> öffnen und <strong>„⤓ Excel-Vorlage“</strong> oder
+          <strong>„⤓ CSV-Vorlage“</strong> speichern.</li>
+        <li>Ausfüllen: <strong>eine Zeile je Einsatzauftrag</strong>, eine Spalte je Feld. Die Excel-Vorlage hat ein Blatt „Beispiel“ und ein
+          Blatt „Anleitung“ mit allen Spalten. In der CSV-Vorlage steht eine Beispielzeile – vorher löschen.</li>
+        <li><strong>„⤒ Tabelle wählen“</strong>: Die App zeigt alle gefundenen Aufträge mit ihrer Seitenzahl.</li>
+        <li><strong>„⤓ Alle in einer PDF“</strong> speichert alle Aufträge in einer Datei (jeder auf einer neuen Seite), oder
+          <strong>„In die Liste übernehmen“</strong> legt sie einzeln in der App an.</li>
+      </ol>
+      <ul>
+        <li>Möglich sind Excel (.xlsx) und CSV mit Semikolon, Komma oder Tabulator. Die Reihenfolge der Spalten ist egal, leere Zeilen
+          werden übersprungen, unbekannte Spalten gemeldet.</li>
+        <li>Zeilenumbrüche in einer Zelle (Alt+Eingabe) bleiben erhalten. In Spalte 5 beginnt eine Leerzeile eine neue Zeile im Vordruck.</li>
+        <li>Spalte „Übung“: „ja“ oder „x“ setzt das Wasserzeichen.</li>
+      </ul>
+    </section>
+
+    <section class="karte" id="kopf">
+      <h2>7. Kopf und Schrift</h2>
+      <p><strong>„⚙ Kopf und Schrift“</strong> gilt für alle Einsatzaufträge auf diesem Gerät und wird nicht mit Link, QR-Code oder Sicherung weitergegeben:</p>
+      <ul>
+        <li><strong>Kennung</strong> links und <strong>Organisation</strong> rechts im Kopf. Beides ist freiwillig; ohne Eintrag bleibt das Feld weg und der Titel wird breiter.</li>
+        <li><strong>„Logo wählen“</strong> setzt ein eigenes Bild rechts in den Kopf, <strong>„Logo entfernen“</strong> nimmt es wieder heraus.</li>
+        <li><strong>„Immer Schrift 10 pt“</strong> schaltet das automatische Verkleinern ab.</li>
+      </ul>
+    </section>
+
+    <section class="karte" id="liste">
+      <h2>8. Liste, Sicherung, Löschen</h2>
+      <ul>
+        <li>Links (auf dem Handy über <strong>☰</strong>) stehen alle Einsatzaufträge auf dem Gerät, der zuletzt bearbeitete oben;
+          antippen zum Öffnen. <strong>EA</strong> = Einsatzauftrag, <strong>ÜB</strong> = Übung, grau = noch leer.
+          Darunter stehen Einsatz und letzte Änderung als <code>TThhmmMMMJJ</code> (z. B. <code>151534DEZ26</code>).</li>
+        <li><strong>„⤓ Alle als Datei sichern“</strong> speichert alle ausgefüllten Einsatzaufträge in einer Datei; einlesen über
+          „⤒ Auftrag einlesen (PDF/Datei)“.</li>
+        <li><strong>„Vom Gerät löschen“</strong> entfernt den geöffneten Einsatzauftrag von diesem Gerät (nach Rückfrage; dort kann mit
+          <strong>„PDF sichern“</strong> vorher noch die PDF gespeichert werden). Weitergegebene Fassungen bleiben erhalten.</li>
+        <li><strong>„← Alle Apps“</strong> führt zur Übersicht der Anwendungen auf taktstruktur.de, <strong>„Anleitung“</strong> (auf dem Handy „?“)
+          zu dieser Seite.</li>
+      </ul>
+    </section>
+
+    <section class="karte" id="darstellung">
+      <h2>9. Darstellung hell/dunkel</h2>
+      <p>Oben im Kopf schaltet der Knopf <strong>„Darstellung: Automatisch“</strong> (auf dem Handy nur das Symbol) bei jedem
+        Tippen weiter: <strong>Automatisch → Hell → Dunkel</strong> → Automatisch …</p>
+      <ul>
+        <li><strong>Automatisch</strong> (Standard) übernimmt die Systemeinstellung des Geräts bzw. Browsers.</li>
+        <li>Die Wahl bleibt auf dem Gerät gespeichert und gilt auch für die Anleitung.</li>
+        <li>Vorschau, PDF und Ausdruck bleiben immer ein helles Blatt.</li>
+      </ul>
+    </section>
+
+    <section class="karte" id="wichtig">
+      <h2>10. Wichtig zu wissen</h2>
+      <ul>
+        <li>Die Daten liegen <strong>nur im Browser dieses Geräts</strong>. Werden die Browserdaten gelöscht oder wird im
+          privaten Modus gearbeitet, sind sie weg. Deshalb wichtige Einsatzaufträge als PDF oder Datei sichern.</li>
+        <li>Datum und Uhrzeit kommen von der Uhr des Geräts – sie sollte richtig gehen.</li>
+        <li>In der PDF stehen nur Zeichen, die die Standardschrift kennt; „→“ wird zu „-&gt;“, Emojis werden zu „?“.</li>
+        <li>Grundlage der App ist
+          <a href="https://github.com/wattnpapa/einsatzauftrag" target="_blank" rel="noopener">wattnpapa/einsatzauftrag</a> von
+          Johannes Rudolph, Lizenz EUPL-1.2.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="fuss">
+    Eine Anwendung von <a href="https://taktstruktur.de/">Taktstruktur</a> ·
+    <a href="./">Einsatzauftrag</a> ·
+    <a href="https://github.com/lukas2138/ts-app-einsatzauftrag" target="_blank" rel="noopener">Quellcode</a> ·
+    <a href="https://taktstruktur.de/impressum.html">Impressum</a> ·
+    <a href="https://taktstruktur.de/datenschutz.html">Datenschutz</a>
+  </footer>
+</body>
+</html>
