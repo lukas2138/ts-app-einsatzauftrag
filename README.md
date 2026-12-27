@@ -26,7 +26,9 @@ Die App spricht keine fremden Server an.
 
 ## Veröffentlichen
 
-In der Testphase nur von Hand: **Actions → Bauen und auf GitHub Pages veröffentlichen → Run workflow**.
+Das Repo bleibt öffentlich, weil die EUPL-1.2 zugänglichen Quellcode verlangt.
+
+Jeder Push auf `main` baut die App und veröffentlicht sie.
 
 Einmalig nötig:
 

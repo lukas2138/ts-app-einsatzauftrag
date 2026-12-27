@@ -16,7 +16,6 @@ Der erste Commit in diesem Repo enthält bereits die Änderungen für Taktstrukt
 | Impressum, Datenschutz | zentral auf `taktstruktur.de`, keine eigene Impressumsseite |
 | Übergabe an das Einsatztagebuch | entfernt, bis es das Einsatztagebuch bei Taktstruktur gibt (`etb.ts`, `geraete.ts`, `kopplung.ts`, `offline.ts`, `codeaustausch.ts`) |
 | Handy als QR-Scanner für den PC | entfernt (`fernscanner.ts`), nutzte den fremden Vermittlungsdienst PeerJS |
-| Veröffentlichung | in der Testphase nur von Hand |
 
 ## Korrekturen übernehmen
 

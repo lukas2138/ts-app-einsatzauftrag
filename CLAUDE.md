@@ -31,5 +31,5 @@ Ausnahme: rein interne Änderungen ohne sichtbare Auswirkung (Refactoring, Tests
 - Grundlage ist `wattnpapa/einsatzauftrag`. Copyright-Vermerke, `LICENSE` und der Hinweis auf Grundlage und Quellcode in der Fußzeile
   bleiben erhalten.
 - Wird eine Datei mit dem Vermerk „Unverändert“ geändert, ihn im Dateikopf durch „Geändert am …“ ersetzen.
-- Die Lizenz verlangt, dass der Quellcode der veröffentlichten App zugänglich ist. Vor einer Umstellung dieses Repos auf privat klären, wo er bereitsteht.
+- Die Lizenz verlangt, dass der Quellcode der veröffentlichten App zugänglich ist. Dieses Repo bleibt deshalb öffentlich (entschieden 27.12.2026).
 - Das Datenformat von Link (`#a=`) und PDF (`einsatzauftrag:v1:`) ist mit der Grundlage austauschbar – nicht ohne Not ändern.
