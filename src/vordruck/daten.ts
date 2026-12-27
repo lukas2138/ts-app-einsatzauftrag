@@ -1,5 +1,5 @@
 // Übernommen aus https://github.com/wattnpapa/einsatzauftrag (src/daten.ts), Copyright (c) 2025-2026 Johannes Rudolph,
-// lizenziert unter der EUPL, Version 1.2 (siehe LICENSE). Unverändert.
+// lizenziert unter der EUPL, Version 1.2 (siehe LICENSE). Geändert am 27.12.2026 (Kommentar).
 
 // Inhalt eines Einsatzauftrags und die feste Gliederung des Vordrucks.
 
@@ -45,7 +45,7 @@ export interface EinsatzauftragDaten {
     uebung?: boolean;
 }
 
-/** Ein Abschnitt des Vordrucks mit gelber Kopfzeile. */
+/** Ein Abschnitt des Vordrucks mit farbiger Kopfzeile. */
 export interface Abschnitt {
     readonly nummer: number;
     readonly titel: string;

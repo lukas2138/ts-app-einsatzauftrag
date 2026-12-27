@@ -1,6 +1,6 @@
 // Übernommen aus https://github.com/wattnpapa/einsatzauftrag (src/satz.ts), Copyright (c) 2025-2026 Johannes Rudolph,
 // lizenziert unter der EUPL, Version 1.2 (siehe LICENSE). Geändert am 27.12.2026:
-// Kopf ohne vorgegebene Kennung und Organisation, Titel schwarz auf weiß.
+// Kopf ohne vorgegebene Kennung und Organisation, Titel schwarz auf weiß, Abschnittszeilen hellblau.
 
 import type { jsPDF } from "jspdf";
 import { ABSCHNITTE, type Abschnitt, type EinsatzauftragDaten } from "./daten.js";
@@ -145,7 +145,7 @@ const ABGESANDT_SPALTEN = [28.4 * QUER, 87.6 * QUER, 136.1 * QUER] as const;
 /** Beginn von „Ort, Datum“, „Unterschrift“ und „Dienststelle“. */
 const ABSCHLUSS_SPALTEN = [9 * QUER, 66 * QUER, 139 * QUER] as const;
 
-const GELB = "#ffffa6";
+const HELLBLAU = "#b3cfff";
 const SCHWARZ = "#000000";
 const GRAU = "#555555";
 /** Wasserzeichen einer Übung: helles Rot, blass genug, dass der Text darüber lesbar bleibt, kräftig genug für den Drucker. */
@@ -572,7 +572,7 @@ class Setzer {
     }
 
     private abschnittKopf(abschnitt: Abschnitt, oben: number, hoehe: number, fortsetzung: boolean): void {
-        this.elemente.push({ art: "flaeche", x: LINKS, y: oben, b: BREITE, h: hoehe, farbe: GELB });
+        this.elemente.push({ art: "flaeche", x: LINKS, y: oben, b: BREITE, h: hoehe, farbe: HELLBLAU });
         this.text(`${abschnitt.nummer}. ${abschnitt.titel}${fortsetzung ? " (Fortsetzung)" : ""}`, LINKS + 1.5, oben + 5.2, SCHRIFT_TITEL, { fett: true });
         if (!fortsetzung) {
             const x = this.erlaeuterungX(abschnitt);
